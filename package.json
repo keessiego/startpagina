@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "@kerkhoff-ict/solora": "^3.2.11"
+  }
+}
